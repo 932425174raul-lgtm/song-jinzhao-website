@@ -1,3 +1,4 @@
 type = "text"
 title = "简历"
+description = "网页版本简历，并提供 PDF 下载。"
 source = "cv.md"

@@ -1,0 +1,18 @@
+type = "card"
+title = "专业技能"
+description = "面向金融、数据、运营与策略工作的实用能力组合。"
+
+[[items]]
+title = "核心优势"
+content = "CFA Level I、CFA ESG、数据分析、报告撰写、市场研究、策略制定、结构化沟通与跨团队协作。"
+tags = ["CFA Level I", "CFA ESG", "策略", "研究"]
+
+[[items]]
+title = "工具能力"
+content = "熟悉 Python、SQL、Tableau、Excel、PowerPoint，可支持数据分析、看板搭建、经营报告与汇报展示。"
+tags = ["Python", "SQL", "Tableau", "Excel", "PowerPoint"]
+
+[[items]]
+title = "职业特质"
+content = "具备理工科教育背景和金融复合背景，表达清晰、抗压能力强、学习速度快，具有良好的团队合作精神。"
+tags = ["沟通", "快速学习", "团队协作"]

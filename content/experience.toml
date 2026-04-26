@@ -1,0 +1,52 @@
+type = "card"
+title = "Experience"
+description = "Selected roles across operations, analytics, project coordination, and engineering."
+
+[[items]]
+title = "Planning & Operations"
+subtitle = "Onewo Space-Tech Service Co., Ltd."
+date = "2024.09 - 2025.07"
+content = """
+- Tracked customer satisfaction, profit, cash flow, and other key operating issues.
+- Built internal operation ledgers and a major-issue tracking mechanism.
+- Managed regional documentation, release, and update workflows to support organizational decisions.
+- Monitored and guided KPI performance for the region and 14 regional companies.
+- Planned and managed regional internal meetings to improve communication and decision quality.
+"""
+tags = ["Operations", "KPI", "Process Management", "Reporting"]
+
+[[items]]
+title = "Project Consultant"
+subtitle = "Nanjing Qiteng Electric Power Construction Co., Ltd."
+date = "2024.01 - 2024.06"
+content = """
+- Supported construction management to keep progress and quality aligned with project requirements.
+- Coordinated with Huaneng power plant stakeholders to resolve implementation and drawing issues.
+- Improved collaboration among the plant, civil construction team, and equipment installation team.
+"""
+tags = ["Project Coordination", "Construction", "Stakeholder Communication"]
+
+[[items]]
+title = "Data Operations"
+subtitle = "Landsea Group Co., Ltd."
+date = "2021.04 - 2022.12"
+content = """
+- Built Tableau and Excel dashboards and produced operating analysis reports covering revenue, cash flow, and project market share.
+- Summarized business models and iterated strategy frameworks, helping improve business gross margin by 35% within three months.
+- Analyzed tail-end property and parking-space markets, supporting marketing strategies that lifted quarterly revenue by 50% quarter over quarter.
+- Cleaned and aggregated multi-source real estate data in Excel, building a basic database from zero to one.
+- Tracked payments, cash flow, regulatory fund release conditions, financing costs, and land-auction strategy adjustments.
+"""
+tags = ["Data Analysis", "Tableau", "Excel", "Business Strategy", "Real Estate"]
+
+[[items]]
+title = "Structural Engineer"
+subtitle = "Nanjing Urban Architectural Design Consulting Co., Ltd."
+date = "2020.01 - 2020.11"
+content = """
+- Reviewed project quantities and prefabrication rates for the Tangshan Han Tian Resort Hotel project.
+- Optimized structural design and helped reduce structural construction cost by about 10%.
+- Used Excel to classify design issues, changes, and coordination problems for the Jiangbei Sand Ship project.
+- Analyzed project cycles, payment recovery, structural characteristics, and owner needs to support bidding and signing strategy.
+"""
+tags = ["Engineering", "Excel", "Cost Optimization", "Project Review"]

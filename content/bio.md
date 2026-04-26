@@ -1,5 +1,7 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am Song Jinzhao, a finance and data-oriented operations professional with a background across property services, real estate operations, project coordination, and structural engineering.
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+My work focuses on turning scattered business information into usable operating systems: building dashboards, cleaning and structuring data, tracking KPIs, writing management reports, and translating market signals into practical strategies.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+I hold an engineering background from the University of Nottingham Ningbo China and the University of Glasgow, and I am currently strengthening my finance and technology profile through FinTech study, CFA Level I, and CFA ESG.
+
+[Download my CV](/song-jinzhao-resume.pdf)

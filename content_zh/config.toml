@@ -1,18 +1,20 @@
 [site]
-title = "刘嘉乐"
-description = "某某大学博士生个人主页。"
-last_updated = "2025年11月18日"
+title = "宋金钊"
+description = "宋金钊的个人主页：金融科技、数据运营、计划运营与市场研究。"
+last_updated = "2026年4月26日"
 
 [author]
-name = "刘嘉乐"
-title = "博士生"
-institution = "某某大学"
+name = "宋金钊"
+title = "金融科技 / 数据运营 / 计划运营"
+institution = "金融、运营与数据分析"
 
 [social]
-location = "城市，国家"
+email = "jinzhaosong1996@163.com"
+location = "南京，中国"
+location_url = "https://maps.google.com/?q=Nanjing%2C%20China"
 location_details = [
-  "理科楼 123 室，",
-  "大学路，城市，国家"
+  "中国江苏南京",
+  "关注金融、数据、运营与策略岗位"
 ]
 
 [[navigation]]
@@ -22,28 +24,22 @@ target = "about"
 href = "/"
 
 [[navigation]]
-title = "论文"
+title = "工作经历"
 type = "page"
-target = "publications"
-href = "/publications"
+target = "experience"
+href = "/experience"
 
 [[navigation]]
-title = "教学"
+title = "专业技能"
 type = "page"
-target = "teaching"
-href = "/teaching"
+target = "skills"
+href = "/skills"
 
 [[navigation]]
-title = "奖项"
+title = "教育经历"
 type = "page"
-target = "awards"
-href = "/awards"
-
-[[navigation]]
-title = "服务"
-type = "page"
-target = "services"
-href = "/services"
+target = "education"
+href = "/education"
 
 [[navigation]]
 title = "简历"

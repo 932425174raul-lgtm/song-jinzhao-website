@@ -1,0 +1,24 @@
+type = "card"
+title = "Education"
+description = "Engineering foundation with an expanding finance and technology profile."
+
+[[items]]
+title = "MSc FinTech"
+subtitle = "University of Nottingham Ningbo China"
+date = "2025.09 - 2026.11"
+content = "Key courses include Financial Markets and Instruments, Financial Programming, Machine Learning and Data Analysis, Econometrics, Financial Reporting, Blockchain, and Cryptocurrency."
+tags = ["FinTech", "Finance", "Data Analysis"]
+
+[[items]]
+title = "MSc Structural Engineering"
+subtitle = "University of Glasgow"
+date = "2018.09 - 2019.12"
+content = "Key courses include Finite Element Analysis, Structural Nonlinear Analysis, Engineering Mathematics, BIM Design, Advanced Structural Analysis, Advanced Reinforced Concrete Design, and Conceptual Design."
+tags = ["Structural Engineering", "BIM", "Engineering Analysis"]
+
+[[items]]
+title = "BEng Civil Engineering"
+subtitle = "University of Nottingham Ningbo China, 2+2 Program"
+date = "2014.09 - 2018.07"
+content = "Built a quantitative engineering foundation across mathematics, structures, design logic, and project-oriented problem solving."
+tags = ["Civil Engineering", "Quantitative Foundation"]

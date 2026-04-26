@@ -1,3 +1,4 @@
 type = "text"
 title = "CV"
+description = "A web version of my resume, with a downloadable PDF."
 source = "cv.md"

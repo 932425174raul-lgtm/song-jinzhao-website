@@ -1,0 +1,18 @@
+type = "card"
+title = "Skills"
+description = "A practical toolkit for finance, analytics, operations, and strategy work."
+
+[[items]]
+title = "Core Strengths"
+content = "CFA Level I, CFA ESG, data analysis, report writing, market research, strategy development, structured communication, and cross-functional collaboration."
+tags = ["CFA Level I", "CFA ESG", "Strategy", "Research"]
+
+[[items]]
+title = "Data & Office Tools"
+content = "Python, SQL, Tableau, Excel, and PowerPoint for analysis, dashboarding, reporting, and presentation."
+tags = ["Python", "SQL", "Tableau", "Excel", "PowerPoint"]
+
+[[items]]
+title = "Professional Profile"
+content = "Engineering-trained and finance-oriented, with clear communication, pressure resilience, fast learning ability, and strong teamwork habits."
+tags = ["Communication", "Learning Agility", "Teamwork"]
